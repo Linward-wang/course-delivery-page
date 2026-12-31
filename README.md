@@ -33,6 +33,7 @@ new-chat/
 | screenshots/ticket.png      | 抽题凭条截图                        | ✅ 已挂网                               |
 | screenshots/3a-tool.png     | 3A 即梦工具界面截图（提示词 + 结果）         | ✅ 已挂网                               |
 | media/3a-main.png           | 3A 产品主图（2048×2048）            | ✅ 已挂网                               |
+| files/3a-reason.docx         | 3A 50 字选图理由                  | ✅ 已挂网                               |
 | screenshots/11a-formula.png | 11A 公式编辑截图（=C3\*D3）           | ✅ 已挂网                               |
 | files/11a-data.xlsx         | 11A Excel 原文件（公式 / 图表 / 条件格式） | ✅ 已挂网                               |
 | files/8a-material.docx      | 8A 100 字素材选择说明（含来源链接）        | ✅ 已挂网                               |
@@ -49,7 +50,6 @@ new-chat/
 | 待补文件                   | 对应位置                    | 命名规则                        |
 | ---------------------- | ----------------------- | --------------------------- |
 | files/3a-prompt.docx   | 3A 完整提示词原文（四段结构）        | 班级 - 姓名 - 学号 - 3A - 提示词原文   |
-| files/3a-reason.docx   | 3A 50 字选图理由             | 班级 - 姓名 - 学号 - 3A - 选图理由    |
 | files/12a-brand.docx   | 12A 100 字品牌关联点说明        | 班级 - 姓名 - 学号 - 12A - 品牌关联说明 |
 
 > 提示词、理由、说明等文字成品，可先直接粘贴到页面对应浅色文本框内，文档同时放入 
