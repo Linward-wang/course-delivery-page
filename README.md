@@ -35,6 +35,7 @@ new-chat/
 | media/3a-main.png           | 3A 产品主图（2048×2048）            | ✅ 已挂网                               |
 | screenshots/11a-formula.png | 11A 公式编辑截图（=C3\*D3）           | ✅ 已挂网                               |
 | files/11a-data.xlsx         | 11A Excel 原文件（公式 / 图表 / 条件格式） | ✅ 已挂网                               |
+| files/8a-material.docx      | 8A 100 字素材选择说明（含来源链接）        | ✅ 已挂网                               |
 | screenshots/8a-mmd.png      | 8A MMD 工程界面截图（四件套配置）          | ✅ 已挂网                               |
 | media/8a-dance.mp4          | 8A 舞蹈视频                       | ✅ 已挂网（⚠ 时长 23 秒，题目要求 10–15 秒，需自行剪辑） |
 | files/12a-plan.docx         | 12A 活动策划简案                    | ✅ 已挂网                               |
@@ -49,7 +50,6 @@ new-chat/
 | ---------------------- | ----------------------- | --------------------------- |
 | files/3a-prompt.docx   | 3A 完整提示词原文（四段结构）        | 班级 - 姓名 - 学号 - 3A - 提示词原文   |
 | files/3a-reason.docx   | 3A 50 字选图理由             | 班级 - 姓名 - 学号 - 3A - 选图理由    |
-| files/8a-material.docx | 8A 100 字素材选择说明          | 班级 - 姓名 - 学号 - 8A - 素材选择说明  |
 | files/12a-brand.docx   | 12A 100 字品牌关联点说明        | 班级 - 姓名 - 学号 - 12A - 品牌关联说明 |
 
 > 提示词、理由、说明等文字成品，可先直接粘贴到页面对应浅色文本框内，文档同时放入 
