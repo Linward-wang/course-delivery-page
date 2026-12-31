@@ -1,0 +1,6 @@
+# 系统与临时文件
+Thumbs.db
+.DS_Store
+*.log
+preview.png
+node_modules/
